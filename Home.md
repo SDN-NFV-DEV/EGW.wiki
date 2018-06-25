@@ -39,3 +39,8 @@ $ ./egw_install.bin all
 
 ### Launch EGW
 
+## License
+
+## Contact Us
+email:1534898891@qq.com
+qq:809768874
