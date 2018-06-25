@@ -7,3 +7,4 @@ Welcome to the EGW wiki! EGW(external gateway) run on dpdk. EGW is used for Laye
 # Software Architecture:
 
 ![](https://github.com/SDN-NFV-DEV/EGW/blob/master/picture/egw-architecture.png)
+
