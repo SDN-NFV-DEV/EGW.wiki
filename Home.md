@@ -1,10 +1,21 @@
 Welcome to the EGW wiki! EGW(external gateway) run on dpdk. EGW is used for Layer-4/7 load balancer and NATGW and VPC cloud network.
 
-# Use Case：
+## Use Case：
 
 ![](https://github.com/SDN-NFV-DEV/EGW/blob/master/picture/egw-scene.png)
 
-# Software Architecture:
+## Software Architecture:
 
 ![](https://github.com/SDN-NFV-DEV/EGW/blob/master/picture/egw-architecture.png)
 
+### Major features
+
+* L4 Load Balancer: work for tunnel mode.
+* L7 Load Balancer: Support http. FLow of https will be change to L4 LB.
+* NAT gate way: Support dynamic nat and conntrack. Suitable for use as security gateway.
+* VPC module: include vpc-lb and vpc-nat fuction. Support standard vxlan protocol.
+* Security: Support TCP syn-proxy,UDP Anti Attack,Conntrack,url check.
+* QoS: Traffic Control.
+* Cluster: Support cluster sync by multicast and unicast. Integrated OSPF and BGP.
+* Prober: Support fault detection like BFD.
+* User-space IP stack (ARP, ICMP LLDP ...).
