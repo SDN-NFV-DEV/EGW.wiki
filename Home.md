@@ -19,3 +19,25 @@ Welcome to the EGW wiki! EGW(external gateway) run on dpdk. EGW is used for Laye
 * Cluster: Support cluster sync by multicast and unicast. Integrated OSPF and BGP.
 * Prober: Support fault detection like BFD.
 * User-space IP stack (ARP, ICMP LLDP ...).
+
+## Quick Start
+
+### Environment
+* Linux Distribution: CentOS 7.3
+* Kernel: 3.10.0-514.el7.x86_64
+* CPU: Intel E5-2626 (User custom)
+* NIC: E1000,Intel 82599,XL710.(User custom)
+* Memory: 64G with two NUMA node.(User custom)
+
+### Clone EGW
+
+$ git clone https://github.com/SDN-NFV-DEV/EGW.git
+$ cd 
+
+### Install EGW
+
+
+### Config EGW
+
+### Launch EGW
+
