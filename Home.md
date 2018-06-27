@@ -30,17 +30,18 @@ Welcome to the EGW wiki! EGW(external gateway) run on dpdk. EGW is used for Laye
 * NIC: E1000,Intel 82599,XL710.(User custom)
 * Memory: 64G with two NUMA node.(User custom)
 
+### License
+
 ### Install EGW
-$ git clone https://github.com/SDN-NFV-DEV/EGW.git
-$ cd 
-$ ./egw_install.bin all
+git clone https://github.com/SDN-NFV-DEV/EGW.git
+cd
+./egw_install.bin all
 
 ### Config EGW
 
 ### Launch EGW
 
-## License
 
 ## Contact Us
 email:1534898891@qq.com
-qq:809768874
+QQ group:809768874
