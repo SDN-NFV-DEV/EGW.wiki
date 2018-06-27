@@ -33,15 +33,21 @@ Welcome to the EGW wiki! EGW(external gateway) run on dpdk. EGW is used for Laye
 ### License
 
 ### Install EGW
-git clone https://github.com/SDN-NFV-DEV/EGW.git
-cd
-./egw_install.bin all
+
+`git clone https://github.com/SDN-NFV-DEV/EGW.git`        
+`cd EGW/release/`         
+`tar -mzxf EGW_V1.0.tar.gz`     
+`./install_egw.bin all`     
 
 ### Config EGW
 
-### Launch EGW
+`cd /usr/local/egw/sbin/`        
+`vi egw_service.sh`
 
+### Launch EGW
+`cd /usr/local/egw/sbin/`     
+`./egw.sh`
 
 ## Contact Us
-email:1534898891@qq.com
-QQ group:809768874
+email: 1534898891@qq.com              
+qq group: 809768874
