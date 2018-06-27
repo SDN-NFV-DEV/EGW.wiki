@@ -31,6 +31,7 @@ Welcome to the EGW wiki! EGW(external gateway) run on dpdk. EGW is used for Laye
 * Memory: 64G with two NUMA node.(User custom)
 
 ### License
+The purpose of licenseis to count the number of user. Please send "server Serial Number" to the the email(1534898891@qq.com). I will return the licenseis to you as soon as possible.
 
 ### Install EGW
 
@@ -47,6 +48,9 @@ Welcome to the EGW wiki! EGW(external gateway) run on dpdk. EGW is used for Laye
 ### Launch EGW
 `cd /usr/local/egw/sbin/`     
 `./egw.sh`
+
+### EGW LOG
+egw log is at /data/egw/log/egw.log
 
 ## Contact Us
 email: 1534898891@qq.com              
